@@ -31,7 +31,8 @@
 
 + [ERD](docs/ERD.md) — 엔티티 기준 ER 다이어그램 (저장소 내 사본)
 + [ERD Cloud 원본](https://www.erdcloud.com/d/phnPQx7Y6eb3PEgD4)
-+ [I.A.](https://docs.google.com/spreadsheets/d/e/2PACX-1vSH_g8bsgR4myaNRF_1J5lAC4tiW9WCoZ3_qyuEv2L5nE_7Gsw2ahzwF4osLGxhecoi7zmQilw5zoRx/pubhtml)
++ [I.A.](docs/IA.md) — 화면 구조 설계서 (저장소 내 사본)
++ [I.A. 원본](https://docs.google.com/spreadsheets/d/e/2PACX-1vSH_g8bsgR4myaNRF_1J5lAC4tiW9WCoZ3_qyuEv2L5nE_7Gsw2ahzwF4osLGxhecoi7zmQilw5zoRx/pubhtml)
 
 ### 화면 구성
 <hr>
